@@ -1,37 +1,36 @@
-## 🚀 Project Steps
+🚀 Project Steps
 
-### Step 1 — Assignment Requirements Padhi
-- CS202 Assignment 01 ka question file carefully read kiya
-- Samjha ke kya banana hai (Student Academic Profile Page)
+Step 1 — Analyzed Assignment Requirements
+- Carefully read the CS202 Assignment 01 question file
+- Understood the goal: build a Student Academic Profile Page
 
-### Step 2 — HTML Structure Banayi
-- `index.html` file create ki
-- Basic HTML structure likhi (`<!DOCTYPE html>`, `<head>`, `<body>`)
+Step 2 — Set Up HTML Structure
+- Created the `index.html` file
+- Written the base HTML structure (`<!DOCTYPE html>`, `<head>`, `<body>`)
+ Step 3 — Built the Header Section
+- Added the main page title: **Student Academic Profile**
+- Included a short description of the page
+- Applied background color using Internal CSS
 
-### Step 3 — Header Section
-- Page ka title add kiya: **Student Academic Profile**
-- Short description add ki
-- Background color apply ki using Internal CSS
+Step 4 — Created the Useful Links Section
+- Added one internal link that scrolls to the Academic Records section
+- Added two external links — Google and Wikipedia (opened in new tab using `target="_blank"`)
 
-### Step 4 — Useful Links Section
-- Ek internal link add kiya jo Academic Records section pe scroll karta hai
-- Do external links add kiye — Google aur Wikipedia (`target="_blank"`)
+Step 5 — Designed the Learning Plan Section
+- Used an ordered list `<ol>` for structured display
+- Listed 5 learning steps (HTML basics, practice, tables, and more)
 
-### Step 5 — Learning Plan Section
-- Ordered list `<ol>` use ki
-- 5 learning steps add kiye (HTML basics, practice, tables, etc.)
+ Step 6 — Added the Student Skills Section
+- Used an unordered list `<ul>` for skill display
+- Listed 5 key skills: HTML, CSS, Problem Solving, Communication, and Teamwork
 
-### Step 6 — Student Skills Section
-- Unordered list `<ul>` use ki
-- 5 skills add ki (HTML, CSS, Problem Solving, Communication, Teamwork)
+ Step 7 — Developed the Academic Records Table
+- Used the `<table>` tag to create a structured table
+- Defined 4 columns: Subject, Course Code, Marks, and Grade
+- Populated the table with 4 student records
 
-### Step 7 — Academic Records Table
-- `<table>` tag use kiya
-- 4 columns banaye: Subject, Course Code, Marks, Grade
-- 4 student records add kiye
-
-### Step 8 — Internal CSS Styling
-- Body, header, sections style ki
-- Table mein hover effect add ki
-- Links ke liye hover color add kiya
-- Sections ko center align kiya margins se
+Step 8 — Applied Internal CSS Styling
+- Styled the body, header, and all sections consistently
+- Added hover effect on table rows for better user experience
+- Applied hover color changes on links
+- Centered and aligned all sections using margins
