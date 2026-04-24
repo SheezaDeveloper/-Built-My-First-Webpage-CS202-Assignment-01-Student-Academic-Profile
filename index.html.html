@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Academic Profile</title>
+
+    <!-- Internal CSS Styling -->
+    <style>
+        /* General Body Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f0f4f8;
+            color: #333333;
+        }
+
+        /* Header Section */
+        #header {
+            background-color: #2c3e50;
+            color: #ffffff;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+        #header h1 {
+            font-size: 36px;
+            margin-bottom: 10px;
+            letter-spacing: 2px;
+        }
+
+        #header p {
+            font-size: 16px;
+            color: #bdc3c7;
+        }
+
+        /* Section Wrapper */
+        .section {
+            width: 80%;
+            margin: 30px auto;
+            background-color: #ffffff;
+            padding: 25px 30px;
+            border: 1px solid #dce1e7;
+            border-radius: 6px;
+        }
+
+        /* Section Headings */
+        .section h2 {
+            font-size: 22px;
+            color: #2c3e50;
+            border-bottom: 2px solid #2c3e50;
+            padding-bottom: 8px;
+            margin-bottom: 18px;
+        }
+
+        /* Useful Links Section */
+        #useful-links a {
+            display: inline-block;
+            margin: 6px 10px 6px 0;
+            color: #2980b9;
+            text-decoration: none;
+            font-size: 15px;
+        }
+
+        #useful-links a:hover {
+            color: #e74c3c;
+            text-decoration: underline;
+        }
+
+        /* Ordered List - Learning Plan */
+        #learning-plan ol {
+            padding-left: 25px;
+        }
+
+        #learning-plan ol li {
+            font-size: 15px;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        /* Unordered List - Student Skills */
+        #student-skills ul {
+            list-style-type: disc;
+            padding-left: 25px;
+        }
+
+        #student-skills ul li {
+            font-size: 15px;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        /* Academic Records Table */
+        #academic-records table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+
+        #academic-records table th {
+            background-color: #2c3e50;
+            color: #ffffff;
+            padding: 12px 15px;
+            text-align: left;
+            font-size: 15px;
+        }
+
+        #academic-records table td {
+            padding: 11px 15px;
+            font-size: 14px;
+            border: 1px solid #dce1e7;
+        }
+
+        #academic-records table tr:nth-child(even) {
+            background-color: #f2f6fb;
+        }
+
+        #academic-records table tr:nth-child(odd) {
+            background-color: #ffffff;
+        }
+
+        #academic-records table tr:hover {
+            background-color: #d6eaf8;
+        }
+
+        /* Footer */
+        #footer {
+            text-align: center;
+            padding: 18px;
+            background-color: #2c3e50;
+            color: #bdc3c7;
+            font-size: 13px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- ===== HEADER SECTION ===== -->
+    <div id="header">
+        <h1>Student Academic Profile</h1>
+        <p>This page displays the academic profile of a student including learning plan, skills, useful links, and academic records.</p>
+    </div>
+
+    <!-- ===== USEFUL LINKS SECTION ===== -->
+    <div id="useful-links" class="section">
+        <h2>Useful Links</h2>
+
+        <!-- Internal link scrolling to Academic Records section -->
+        <a href="#academic-records">&#8594; View Academic Records (Internal Link)</a>
+        <br>
+
+        <!-- External links opening in new tab -->
+        <a href="https://www.google.com" target="_blank">&#127760; Google</a>
+        <a href="https://www.wikipedia.org" target="_blank">&#128214; Wikipedia</a>
+    </div>
+
+    <!-- ===== LEARNING PLAN SECTION ===== -->
+    <div id="learning-plan" class="section">
+        <h2>Learning Plan</h2>
+        <ol>
+            <li>Learn the basics of HTML including tags, elements, and attributes.</li>
+            <li>Practice building simple web pages using headings, paragraphs, and links.</li>
+            <li>Understand and apply HTML Table tags to display data neatly.</li>
+            <li>Use HTML List tags (ordered and unordered) to organize information.</li>
+            <li>Apply internal CSS styling to improve the visual appearance of web pages.</li>
+        </ol>
+    </div>
+
+    <!-- ===== STUDENT SKILLS SECTION ===== -->
+    <div id="student-skills" class="section">
+        <h2>Student Skills</h2>
+        <ul>
+            <li>HTML – Ability to create structured web pages using standard HTML tags.</li>
+            <li>Problem Solving – Ability to break down complex tasks into manageable steps.</li>
+            <li>Communication – Clear written and verbal communication skills.</li>
+            <li>Teamwork – Ability to collaborate effectively with others in group projects.</li>
+            <li>CSS Styling – Basic knowledge of applying styles to HTML elements.</li>
+        </ul>
+    </div>
+
+    <!-- ===== ACADEMIC RECORDS SECTION ===== -->
+    <div id="academic-records" class="section">
+        <h2>Academic Records</h2>
+        <table>
+            <tr>
+                <th>Subject</th>
+                <th>Course Code</th>
+                <th>Marks</th>
+                <th>Grade</th>
+            </tr>
+            <tr>
+                <td>Fundamentals of Front-End Development</td>
+                <td>CS202</td>
+                <td>85</td>
+                <td>A</td>
+            </tr>
+            <tr>
+                <td>Introduction to Computing</td>
+                <td>CS101</td>
+                <td>78</td>
+                <td>B+</td>
+            </tr>
+            <tr>
+                <td>Object Oriented Programming</td>
+                <td>CS304</td>
+                <td>91</td>
+                <td>A+</td>
+            </tr>
+            <tr>
+                <td>Database Management Systems</td>
+                <td>CS403</td>
+                <td>74</td>
+                <td>B</td>
+            </tr>
+        </table>
+    </div>
+
+    <!-- ===== FOOTER ===== -->
+    <div id="footer">
+        <p>CS202 – Fundamentals of Front-End Development | Spring 2026 | Virtual University of Pakistan</p>
+    </div>
+
+</body>
+</html>
